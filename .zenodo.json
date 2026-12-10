@@ -1,0 +1,13 @@
+{
+  "title": "Curve25519 scalar inversion (L - 2): 275-operation addition chain, 249 S + 26 M",
+  "upload_type": "software",
+  "description": "<p>A constant-time Fermat addition chain for Curve25519 / Ed25519 / Ristretto255 scalar inversion, x<sup>-1</sup> = x<sup>L-2</sup> mod L, where L = 2<sup>252</sup> + 27742317777372353535851937790883648493.</p><p>Length 275 = 249 squarings + 26 multiplications. It has the same length as the best known chain (243 S + 32 M, Brian Smith 2026, listed at additionchains.com) and replaces six multiplications with six squarings, so its cost is lower for every S/M ratio below 1 (0.8S + M = 225.20 against 226.40). Peak live 256-bit registers: 11 in place (12 in pure SSA form).</p><p>Contents: the schedule in addchain-style notation (curve25519_inv_249s_26m.acc), the explicit 275-step index list (chain_steps.txt) and a zero-dependency Python verifier (verify.py) that rebuilds the chain from x, checks the operation counts and the final exponent, and runs 100 modular-inverse checks mod L.</p>",
+  "creators": [{ "name": "VerifyHash" }],
+  "license": "MIT",
+  "keywords": ["addition chain", "Curve25519", "Ed25519", "Ristretto255", "scalar inversion", "modular inversion", "Fermat inversion", "constant-time", "elliptic curve cryptography"],
+  "related_identifiers": [
+    { "identifier": "https://verifyhash.com/research/curve25519-scalar-inv-275/", "relation": "isDocumentedBy", "scheme": "url" },
+    { "identifier": "http://additionchains.com/LargeChains.html", "relation": "references", "scheme": "url" }
+  ],
+  "version": "1.0.1"
+}
