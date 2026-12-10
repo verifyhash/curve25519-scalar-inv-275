@@ -1,5 +1,7 @@
 # Curve25519 Scalar Inversion (`L - 2`) — 275-Op Addition Chain (`249 S + 26 M`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25033597.svg)](https://doi.org/10.5281/zenodo.25033597)
+
 Author: **VerifyHash** (<https://verifyhash.com>)  
 Date: 2026
 
@@ -56,3 +58,7 @@ Expected output:
 ## License
 
 MIT License — free for use in cryptographic libraries with attribution.
+
+## Cite
+
+VerifyHash (2026). *Curve25519 scalar inversion (L - 2): 275-operation addition chain, 249 S + 26 M.* Zenodo. <https://doi.org/10.5281/zenodo.25033597>

@@ -10,6 +10,7 @@ date-released: "2026-12-10"
 license: MIT
 repository-code: "https://github.com/verifyhash/curve25519-scalar-inv-275"
 url: "https://verifyhash.com/research/curve25519-scalar-inv-275/"
+doi: "10.5281/zenodo.25033597"
 abstract: "Constant-time Fermat addition chain for Curve25519 / Ed25519 / Ristretto255 scalar inversion (exponent L - 2): 275 operations = 249 squarings + 26 multiplications, 0.8S + M = 225.20, 11 peak live 256-bit registers, with a zero-dependency Python verifier."
 keywords:
   - addition chain
