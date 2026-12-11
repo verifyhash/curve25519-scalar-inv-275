@@ -16,6 +16,7 @@ L - 2 = 0x1000000000000000000000000000000014DEF9DEA2F79CD65812631A5CF5D3EB
 
 - **Total operations:** **`275`** (`249` squarings + `26` multiplications)
 - **Strict Pareto dominance over `243S + 32M = 275`:** Ties the shortest known 275-op chain length while replacing **6 multiplications with 6 squarings**, yielding a strictly lower cost for **every `S/M < 1.00`**.
+- **Listed:** since 10 December 2026 this chain is the one listed for Curve25519 scalar inversion at [`additionchains.com`](https://additionchains.com/LargeChains.html).
 - **Peak live registers:** **`11`** 256-bit registers in-place (`352 bytes` stack; `12` in pure SSA = `384 bytes`), with zero long-lived peeled powers.
 - **Key structure:** Uses a non-binary power-of-2 bridge (`512 = 33 + 479`) that skips `64, 128, 256` completely, constructing `2^127` together with all 9 precomputed tail values in `124 S + 10 M`, followed by a `125 S + 16 M` tail.
 
